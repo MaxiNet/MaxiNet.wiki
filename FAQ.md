@@ -1,3 +1,11 @@
+* [Something does not work](#something-does-not-work)
+* [My experiment hangs at "INFO:maxinet:waiting for Worker 1 to register on nameserver..."](#my-experiment-hangs-at-infomaxinetwaiting-for-worker-1-to-register-on-nameserver)
+* [MaxiNet outputs the following error: "ConnectionClosedError: receiving: not enough data"](#maxinet-outputs-the-following-error-connectionclosederror-receiving-not-enough-data)
+
+
+***
+
+
 ###  Something does not work
 See [Debugging-MaxiNet](Debugging-MaxiNet)
 
