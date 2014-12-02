@@ -1,6 +1,7 @@
 * [Something does not work](#something-does-not-work)
 * [My experiment hangs at "INFO:maxinet:waiting for Worker 1 to register on nameserver..."](#my-experiment-hangs-at-infomaxinetwaiting-for-worker-1-to-register-on-nameserver)
 * [MaxiNet outputs the following error: "ConnectionClosedError: receiving: not enough data"](#maxinet-outputs-the-following-error-connectionclosederror-receiving-not-enough-data)
+* [maxinet_plot.py creates shifted output](#
 
 
 ***
@@ -26,3 +27,7 @@ In addition you should check if your network card has TSO enabled (TCP segmentat
 ###  MaxiNet outputs the following error: "ConnectionClosedError: receiving: not enough data"
 
 This error is often an indication that an mininet instance on an Worker failed and shut down the Worker process. To debug this have a look at [Debugging-MaxiNet#retrieving-worker-output](Debugging-MaxiNet#retrieving-worker-output)
+
+### maxinet_plot.py creates shifted output
+
+This happens when the clocks of the different workers drift apart. Sync your worker clocks via e.g. `ntpdate time1.upb.de`
