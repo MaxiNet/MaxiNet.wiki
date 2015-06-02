@@ -20,7 +20,8 @@ Run this command in a separate shell at the Frontend and you will most likely se
 
     sudo python maxinet/Worker/server.py 192.168.13.1:9090 246418824594943074221817199569461582509
 
-A ping between any two host pairs works well but using iperf i observe very low data rates
+###  A ping between any two host pairs works well but using iperf i observe very low data rates
+
 Check the MTU of your physical interfaces. In the default configuration, MaxiNet requires the network to handle Ethernet packets with at least 1600 bytes. If your network is not able to handle these packets you can instruct MaxiNet to work around this by setting `runWith1500MTU = True` in your ~/.MaxiNet config file.  
 In addition you should check if your network card has TSO enabled (TCP segmentation offloading). You can check that with `ethtool -k <interface>` and disable TSO with `ethtool -K <interface> tso off`. 
 
