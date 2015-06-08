@@ -12,7 +12,7 @@ In the [all] section, global settings of MaxiNet can be adjusted.
 The password that is used by the worker nodes to authenticate themselves to the FrontendServer.
 
 ### controller
-In the format <ip>:<port> is the default OpenFlow controller that is used to control the emulated switches. This parameter can be overwritten by explicitly assigning a controller in an experiment.
+In the format ip:port is the default OpenFlow controller that is used to control the emulated switches. This parameter can be overwritten by explicitly assigning a controller in an experiment.
 
 ### logLevel
 The amount of information that is logged by MaxiNet.
