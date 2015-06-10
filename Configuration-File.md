@@ -42,7 +42,7 @@ and
 In the remainder of the config file, however, you only need to refer to the first IP address of each block (172.16.0.1 resp. 172.16.0.11)
 
 ### deactivateTSO
-TCP-segmentation-offloading (TSO) is used by some Ethernet-cards to join multiple segments into larger packets. This however only works, if the new packets are not larger than the MTU of the (emulated) network. To prevent from packet-loss due to too-large TCP packets, set deactivateTSO = True. In that case, TSO is disabled on ALL emulated network interfaces. 
+TCP-segmentation-offloading (TSO) is used by some Ethernet-cards to join multiple segments into larger packets. This works only if the new packets are not larger than the MTU of the (emulated) network. To prevent from packet-loss due to too large TCP packets, set deactivateTSO = True. In that case, TSO is disabled on ALL emulated network interfaces. 
 
 ### sshuser
 The user MaxiNet should use for the ssh connections. If your system has an explicit root account (as for example in Debian) you can set sshuser to root. Otherwise (as in Ubuntu), you need to specify a user account that is available at all Workers.
