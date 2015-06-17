@@ -2,7 +2,9 @@
 
 This page includes information for MaxiNet version >= 1.0
 
-The MaxiNet configuration file is located at ~/.MaxiNet.cfg and comprises multiple sections. This page explains each and every parameter you can set.
+The MaxiNet configuration file is located at ~/.MaxiNet.cfg or /etc/Maxinet.cfg and comprises multiple sections. This page explains each and every parameter you can set.
+
+MaxiNet gives precedence to /etc/Maxinet.cfg over ~/.MaxiNet.cfg.
 
 ## The [all] Section
 
