@@ -1,0 +1,2 @@
+To try out the **experimental** STT tunneling feature check out the stt_tunneling branch of MaxiNet.
+Be aware that STT will only work with OpenVSwitch switches and that rate limiting settings etc. do not have an effect on the tunnels.
