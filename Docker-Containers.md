@@ -58,6 +58,20 @@ Of course any valid Docker image can be used here.
 A complete example can be found under _MaxiNet/Frontend/examples/dockerSimplePing.py_
 
 ## Advanced Topics
+### Remove Docker Containers After Crashes
+If an Experiment object is not stopped properly (for example, because of an
+exception) the Docker containers on the workers will not be removed. The
+experiment cannot be re-run until these containers are removed manually.
+Therefore it is a good practice to enclose the actual experiment in a try-block
+and to stop the experiment in the finally-catch:
+
+    exp.setup()
+    try:
+        # some experiments ...
+    finally:
+        exp.stop()
+
+
 ### Docker Attributes and Methods
 The Docker host class has a few additional attributes and methods to the
 default host class, for example to set the CPU time or memory limit. These are
